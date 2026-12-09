@@ -1,0 +1,1088 @@
+{
+ "parts": {
+  "side_plate_left": {
+   "pn": "CG-101L",
+   "desc": "Side plate, left",
+   "folder": "laser_al",
+   "vol": null,
+   "bodies": 1,
+   "qty": 1
+  },
+  "side_plate_right": {
+   "pn": "CG-101R",
+   "desc": "Side plate, right",
+   "folder": "laser_al",
+   "vol": null,
+   "bodies": 1,
+   "qty": 1
+  },
+  "rear_plate": {
+   "pn": "CG-102",
+   "desc": "Rear plate",
+   "folder": "laser_al",
+   "vol": null,
+   "bodies": 1,
+   "qty": 1
+  },
+  "front_fascia": {
+   "pn": "CG-103",
+   "desc": "Front fascia",
+   "folder": "laser_al",
+   "vol": null,
+   "bodies": 1,
+   "qty": 1
+  },
+  "top_tab": {
+   "pn": "CG-104",
+   "desc": "Roof tab",
+   "folder": "laser_al",
+   "vol": null,
+   "bodies": 1,
+   "qty": 1
+  },
+  "yoke_bottom": {
+   "pn": "CG-105",
+   "desc": "Latch hook, bottom",
+   "folder": "laser_al",
+   "vol": null,
+   "bodies": 1,
+   "qty": 1
+  },
+  "yoke_top": {
+   "pn": "CG-106",
+   "desc": "Latch hook, top",
+   "folder": "laser_al",
+   "vol": null,
+   "bodies": 1,
+   "qty": 1
+  },
+  "latch_servo_plate": {
+   "pn": "CG-107",
+   "desc": "Latch servo plate",
+   "folder": "laser_al",
+   "vol": null,
+   "bodies": 1,
+   "qty": 1
+  },
+  "thigh": {
+   "pn": "CG-201",
+   "desc": "Thigh",
+   "folder": "laser_al",
+   "vol": null,
+   "bodies": 1,
+   "qty": 2
+  },
+  "shank": {
+   "pn": "CG-202",
+   "desc": "Shank",
+   "folder": "laser_al",
+   "vol": null,
+   "bodies": 1,
+   "qty": 2
+  },
+  "crank": {
+   "pn": "CG-203",
+   "desc": "Knee crank",
+   "folder": "laser_al",
+   "vol": null,
+   "bodies": 1,
+   "qty": 2
+  },
+  "push_rod": {
+   "pn": "CG-204",
+   "desc": "Knee push rod",
+   "folder": "laser_al",
+   "vol": null,
+   "bodies": 1,
+   "qty": 2
+  },
+  "hip_link": {
+   "pn": "CG-205",
+   "desc": "Hip drive link",
+   "folder": "laser_al",
+   "vol": null,
+   "bodies": 1,
+   "qty": 2
+  },
+  "hip_arm": {
+   "pn": "CG-206",
+   "desc": "Hip drive arm",
+   "folder": "laser_al",
+   "vol": null,
+   "bodies": 1,
+   "qty": 2
+  },
+  "horn_adapter": {
+   "pn": "CG-207",
+   "desc": "Horn adapter",
+   "folder": "laser_al",
+   "vol": null,
+   "bodies": 1,
+   "qty": 2
+  },
+  "knee_hub": {
+   "pn": "CG-401",
+   "desc": "Knee hub",
+   "folder": "machined",
+   "vol": null,
+   "bodies": 1,
+   "qty": 2
+  },
+  "hub_cap": {
+   "pn": "CG-402",
+   "desc": "Hub cap",
+   "folder": "machined",
+   "vol": null,
+   "bodies": 1,
+   "qty": 2
+  },
+  "top_cover": {
+   "pn": "CG-301",
+   "desc": "Top cover",
+   "folder": "printed",
+   "vol": null,
+   "bodies": 1,
+   "qty": 1
+  },
+  "belly_tray": {
+   "pn": "CG-302",
+   "desc": "Belly tray",
+   "folder": "printed",
+   "vol": null,
+   "bodies": 1,
+   "qty": 1
+  },
+  "rear_module": {
+   "pn": "CG-303",
+   "desc": "Rear module",
+   "folder": "printed",
+   "vol": null,
+   "bodies": 1,
+   "qty": 1
+  },
+  "pogo_pedestal": {
+   "pn": "CG-304",
+   "desc": "Pogo pedestal",
+   "folder": "printed",
+   "vol": 480.0,
+   "bodies": 1,
+   "qty": 1
+  },
+  "bumpers": {
+   "pn": "CG-305",
+   "desc": "Bumper set",
+   "folder": "printed",
+   "vol": null,
+   "bodies": 3,
+   "qty": 1
+  },
+  "aruco_marker": {
+   "pn": "CG-306",
+   "desc": "ArUco marker",
+   "folder": "printed",
+   "vol": null,
+   "bodies": 2,
+   "qty": 1
+  },
+  "tof_bracket": {
+   "pn": "CG-307",
+   "desc": "Depth camera bracket",
+   "folder": "printed",
+   "vol": null,
+   "bodies": 1,
+   "qty": 1
+  },
+  "wheel_spacer": {
+   "pn": "CG-308",
+   "desc": "Wheel spacer",
+   "folder": "printed",
+   "vol": null,
+   "bodies": 1,
+   "qty": 2
+  },
+  "latch_column": {
+   "pn": "CG-309",
+   "desc": "Latch column",
+   "folder": "printed",
+   "vol": null,
+   "bodies": 1,
+   "qty": 1
+  },
+  "nose_cone": {
+   "pn": "CG-403",
+   "desc": "Nose cone",
+   "folder": "machined",
+   "vol": null,
+   "bodies": 1,
+   "qty": 1
+  },
+  "servo_st3215": {
+   "pn": "CG-501",
+   "desc": "Feetech ST3215 servo",
+   "folder": "purchased",
+   "vol": null,
+   "bodies": 1,
+   "qty": 4
+  },
+  "servo_horn_st3215": {
+   "pn": "CG-501",
+   "desc": "Metal horn supplied with the ST3215: 19.2 mm disc, four M3 holes on a 14 mm circle, held by the M3 x 6 centre screw",
+   "folder": "purchased",
+   "vol": null,
+   "bodies": 1,
+   "qty": 4
+  },
+  "latch_servo_hd1910": {
+   "pn": "CG-502",
+   "desc": "Feetech HD-1910-C001 dual-shaft servo",
+   "folder": "purchased",
+   "vol": null,
+   "bodies": 1,
+   "qty": 1
+  },
+  "latch_servo_horn": {
+   "pn": "CG-502",
+   "desc": "Horn of the HD-1910 (two per servo, drive and idler): 16 mm disc, eight M2 holes on a 12 mm circle",
+   "folder": "purchased",
+   "vol": null,
+   "bodies": 1,
+   "qty": 2
+  },
+  "wheel_ddsm210_stator": {
+   "pn": "CG-503",
+   "desc": "Waveshare DDSM210 hub wheel, fixed side: the 25 mm mounting boss with three 2.3 mm holes, 6 deep, on an 18 mm circle, and the cable socket (not drawn)",
+   "folder": "purchased",
+   "vol": null,
+   "bodies": 1,
+   "qty": 2
+  },
+  "wheel_ddsm210_rotor": {
+   "pn": "CG-503",
+   "desc": "Waveshare DDSM210 hub wheel, turning side (same bought part as the stator)",
+   "folder": "purchased",
+   "vol": null,
+   "bodies": 1,
+   "qty": 2
+  },
+  "battery_5s": {
+   "pn": "CG-504",
+   "desc": "5S 18650 pack, cells across the body",
+   "folder": "purchased",
+   "vol": null,
+   "bodies": 5,
+   "qty": 1
+  },
+  "pi5_with_cooler": {
+   "pn": "CG-505",
+   "desc": "Raspberry Pi 5 with Active Cooler, hung component side up",
+   "folder": "purchased",
+   "vol": null,
+   "bodies": 1,
+   "qty": 1
+  },
+  "tof_camera": {
+   "pn": "CG-506",
+   "desc": "Arducam ToF camera B0410",
+   "folder": "purchased",
+   "vol": null,
+   "bodies": 1,
+   "qty": 1
+  },
+  "colour_camera": {
+   "pn": "CG-507",
+   "desc": "5 MP OV5647 camera board, 25 x 24",
+   "folder": "purchased",
+   "vol": null,
+   "bodies": 1,
+   "qty": 1
+  },
+  "imu": {
+   "pn": "CG-508",
+   "desc": "IMU breakout, hung under the cover",
+   "folder": "purchased",
+   "vol": null,
+   "bodies": 1,
+   "qty": 1
+  },
+  "buck_12v": {
+   "pn": "CG-509",
+   "desc": "12 V 8 A buck converter, bonded to the rear floor",
+   "folder": "purchased",
+   "vol": null,
+   "bodies": 1,
+   "qty": 1
+  },
+  "buck_5v": {
+   "pn": "CG-510",
+   "desc": "5 V 5 A buck converter, bonded to the rear floor",
+   "folder": "purchased",
+   "vol": null,
+   "bodies": 1,
+   "qty": 1
+  },
+  "pogo_female": {
+   "pn": "CG-511",
+   "desc": "4-pin magnetic link connector, female",
+   "folder": "purchased",
+   "vol": null,
+   "bodies": 1,
+   "qty": 1
+  },
+  "pogo_male": {
+   "pn": "CG-512",
+   "desc": "4-pin magnetic link connector, male",
+   "folder": "purchased",
+   "vol": null,
+   "bodies": 1,
+   "qty": 1
+  },
+  "dowel_pin_d5x5": {
+   "pn": "HW-DOW-5x5",
+   "desc": "Dowel pin 5 m6 x 5, ISO 8734: the roof lock pin, pressed into the roof tab. Axis +z from the origin",
+   "folder": "hardware",
+   "vol": null,
+   "bodies": 1,
+   "qty": 1
+  },
+  "screw_m3x8_csk": {
+   "pn": "HW-CSK-M3x8",
+   "desc": "Countersunk socket screw M3 x 8, ISO 10642 (head drawn 6.0). Origin on the head's top face, shank along +z",
+   "folder": "hardware",
+   "vol": null,
+   "bodies": 1,
+   "qty": 12
+  },
+  "screw_m3x6_csk": {
+   "pn": "HW-CSK-M3x6",
+   "desc": "Countersunk socket screw M3 x 6, ISO 10642 (head drawn 6.0). Origin on the head's top face, shank along +z",
+   "folder": "hardware",
+   "vol": null,
+   "bodies": 1,
+   "qty": 27
+  },
+  "screw_m3x8_button": {
+   "pn": "HW-BUT-M3x8",
+   "desc": "Button head screw M3 x 8, ISO 7380-1. Origin under the head, shank along +z",
+   "folder": "hardware",
+   "vol": null,
+   "bodies": 1,
+   "qty": 10
+  },
+  "screw_m3x12_pan": {
+   "pn": "HW-PAN-M3x12",
+   "desc": "Pan head screw M3 x 12, ISO 7045. Origin under the head, shank along +z",
+   "folder": "hardware",
+   "vol": null,
+   "bodies": 1,
+   "qty": 2
+  },
+  "standoff_m3_d6x12": {
+   "pn": "HW-STO-M3x12",
+   "desc": "Round standoff, M3 female both ends, 6 across x 12 long. Origin on one face, axis +z",
+   "folder": "hardware",
+   "vol": 254.46900494077323,
+   "bodies": 1,
+   "qty": 4
+  },
+  "standoff_m2p5_d5x20": {
+   "pn": "HW-STO-M2.5x20",
+   "desc": "Round standoff, M2.5 female both ends, 5 across x 20 long. Origin on one face, axis +z",
+   "folder": "hardware",
+   "vol": 294.5243112740431,
+   "bodies": 1,
+   "qty": 4
+  },
+  "screw_m2p5x6_csk": {
+   "pn": "HW-CSK-M2.5x6",
+   "desc": "Countersunk socket screw M2.5 x 6, ISO 10642. Origin on the head's top face, shank along +z",
+   "folder": "hardware",
+   "vol": null,
+   "bodies": 1,
+   "qty": 4
+  },
+  "screw_m2p5x5_pan": {
+   "pn": "HW-PAN-M2.5x5",
+   "desc": "Pan head screw M2.5 x 5, ISO 7045. Origin under the head, shank along +z",
+   "folder": "hardware",
+   "vol": null,
+   "bodies": 1,
+   "qty": 7
+  },
+  "screw_m2p5x6_pan": {
+   "pn": "HW-PAN-M2.5x6",
+   "desc": "Pan head screw M2.5 x 6, ISO 7045. Origin under the head, shank along +z",
+   "folder": "hardware",
+   "vol": null,
+   "bodies": 1,
+   "qty": 2
+  },
+  "screw_m3x6_button": {
+   "pn": "HW-BUT-M3x6",
+   "desc": "Button head screw M3 x 6, ISO 7380-1. Origin under the head, shank along +z",
+   "folder": "hardware",
+   "vol": null,
+   "bodies": 1,
+   "qty": 3
+  },
+  "spacer_m2_d4x3": {
+   "pn": "HW-SPC-4x2.2x3",
+   "desc": "Round spacer 4 OD x 2.2 bore x 3 long. Origin on one face, axis +z",
+   "folder": "hardware",
+   "vol": 26.29513051054657,
+   "bodies": 1,
+   "qty": 4
+  },
+  "screw_m2x8_csk": {
+   "pn": "HW-CSK-M2x8",
+   "desc": "Countersunk socket screw M2 x 8, ISO 10642. Origin on the head's top face, shank along +z",
+   "folder": "hardware",
+   "vol": null,
+   "bodies": 1,
+   "qty": 4
+  },
+  "nut_m2": {
+   "pn": "HW-NUT-M2",
+   "desc": "Hex nut M2, ISO 4032 (drawn round, 4 across flats). Origin on one face, axis +z",
+   "folder": "hardware",
+   "vol": 15.079644737231007,
+   "bodies": 1,
+   "qty": 4
+  },
+  "screw_st2x6_csk": {
+   "pn": "HW-CSK-ST2x6",
+   "desc": "Countersunk self-tapping screw for plastic, 2 x 6. Origin on the head's top face, shank along +z",
+   "folder": "hardware",
+   "vol": null,
+   "bodies": 1,
+   "qty": 4
+  },
+  "standoff_m3_d6x38p2": {
+   "pn": "HW-STO-M3x38.2-spine",
+   "desc": "Round standoff, M3 female both ends, 6 across x 38.2 long. Origin on one face, axis +z",
+   "folder": "hardware",
+   "vol": 810.0596657281282,
+   "bodies": 1,
+   "qty": 1
+  },
+  "screw_m2x14_csk": {
+   "pn": "HW-CSK-M2x14",
+   "desc": "Countersunk socket screw M2 x 14, ISO 10642. Origin on the head's top face, shank along +z",
+   "folder": "hardware",
+   "vol": null,
+   "bodies": 1,
+   "qty": 4
+  },
+  "screw_m2x4_csk": {
+   "pn": "HW-CSK-M2x4",
+   "desc": "Countersunk socket screw M2 x 4, ISO 10642. Origin on the head's top face, shank along +z",
+   "folder": "hardware",
+   "vol": null,
+   "bodies": 1,
+   "qty": 4
+  },
+  "screw_st2x8_csk": {
+   "pn": "HW-CSK-ST2x8",
+   "desc": "Countersunk self-tapping screw for plastic, 2 x 8. Origin on the head's top face, shank along +z",
+   "folder": "hardware",
+   "vol": null,
+   "bodies": 1,
+   "qty": 16
+  },
+  "screw_m3x20_csk": {
+   "pn": "HW-CSK-M3x20",
+   "desc": "Countersunk socket screw M3 x 20, ISO 10642 (head drawn 6.0). Origin on the head's top face, shank along +z",
+   "folder": "hardware",
+   "vol": null,
+   "bodies": 1,
+   "qty": 8
+  },
+  "bearing_6704_2rs": {
+   "pn": "HW-6704-2RS",
+   "desc": "Thin-section ball bearing 6704-2RS, 20 x 27 x 4. Origin on one face, axis +z",
+   "folder": "hardware",
+   "vol": 1033.583983031042,
+   "bodies": 1,
+   "qty": 2
+  },
+  "screw_st2p9x13_pan": {
+   "pn": "HW-PAN-ST2.9x13",
+   "desc": "Pan head screw ST2.9 self-tapping x 13, ISO 7049. Origin under the head, shank along +z",
+   "folder": "hardware",
+   "vol": null,
+   "bodies": 1,
+   "qty": 6
+  },
+  "washer_m3_shim_1p0": {
+   "pn": "HW-SHIM-3x6x1",
+   "desc": "Shim ring 3 x 6 x 1.0, DIN 988. Origin on one face, axis +z",
+   "folder": "hardware",
+   "vol": 21.205750411731103,
+   "bodies": 1,
+   "qty": 8
+  },
+  "shoulder_screw_d4x4_m3": {
+   "pn": "HW-SHS-4x4",
+   "desc": "Shoulder screw, 4 mm shoulder x 4, M3 thread x 4, ultra-low head 6 x 1.3. Origin at the shoulder seat, head along +z",
+   "folder": "hardware",
+   "vol": null,
+   "bodies": 1,
+   "qty": 10
+  },
+  "bushing_gfm_0405_03": {
+   "pn": "HW-GFM-0405-03",
+   "desc": "igus iglidur G flanged bushing GFM-0405-03: 4 x 5.5 x 3, flange 9.5 x 0.75. Origin on the flange face, sleeve along +z",
+   "folder": "hardware",
+   "vol": null,
+   "bodies": 1,
+   "qty": 10
+  },
+  "washer_m3_shim_0p5": {
+   "pn": "HW-SHIM-3x6x0.5",
+   "desc": "Shim ring 3 x 6 x 0.5, DIN 988. Origin on one face, axis +z",
+   "folder": "hardware",
+   "vol": 10.602875205865551,
+   "bodies": 1,
+   "qty": 2
+  },
+  "shoulder_screw_d4x8_m3": {
+   "pn": "HW-SHS-4x8",
+   "desc": "Shoulder screw, 4 mm shoulder x 8, M3 thread x 4, ultra-low head 6 x 1.3. Origin at the shoulder seat, head along +z",
+   "folder": "hardware",
+   "vol": null,
+   "bodies": 1,
+   "qty": 2
+  },
+  "spacer_m4_d6x4": {
+   "pn": "HW-SPC-6x4.3x4",
+   "desc": "Round spacer 6 OD x 4.3 bore x 4 long. Origin on one face, axis +z",
+   "folder": "hardware",
+   "vol": 55.009287364357284,
+   "bodies": 1,
+   "qty": 2
+  }
+ },
+ "kin": {
+  "ROD": 79.99999999999999,
+  "TDIR": 220.7200471642217,
+  "ARM_OFF": -129.2708228898053,
+  "HIP_LIM": [
+   -59.87153109111583,
+   45.1182391677938
+  ],
+  "KNEE_LIM": [
+   -80.72809000799124,
+   52.784705596090035
+  ],
+  "KNEE_RHO": [
+   12.177942147454104,
+   143.14425866206506
+  ],
+  "LATCH": [
+   -38.0,
+   0.0
+  ],
+  "cruise": {
+   "H": [
+    0.0,
+    35.0
+   ],
+   "K": [
+    -60.63249021789428,
+    -17.189090143218195
+   ],
+   "W": [
+    0.0,
+    -83.7
+   ],
+   "D": [
+    -41.769048816771615,
+    -37.88137320977253
+   ],
+   "C": [
+    18.86344140112266,
+    14.307716933445647
+   ],
+   "thigh": -139.2799528357783,
+   "shank": -47.647160225068106
+  },
+  "A1": [
+   -0.5058207646604853,
+   54.99360261068621
+  ],
+  "A2": [
+   25.494179235339516,
+   54.99360261068621
+  ],
+  "S_LO": [
+   -22.757111562754893,
+   54.547733201584464
+  ],
+  "S_HI": [
+   8.94547604019074,
+   6.364734008318109
+  ],
+  "planes": {
+   "A": [
+    0.4,
+    3.4
+   ],
+   "B": [
+    5.15,
+    8.15
+   ],
+   "C": [
+    9.9,
+    12.9
+   ],
+   "D": [
+    14.65,
+    17.65
+   ],
+   "E": [
+    18.2,
+    21.2
+   ],
+   "F": [
+    22.45,
+    25.45
+   ],
+   "wheel_face": 22.65
+  },
+  "width": 176.3,
+  "poses": {
+   "60": {
+    "H": [
+     0.0,
+     35.0
+    ],
+    "K": [
+     -78.60594926141208,
+     20.13040885860306
+    ],
+    "W": [
+     0.0,
+     -23.700000000000003
+    ],
+    "D": [
+     -54.15076504675054,
+     6.494281658148779
+    ],
+    "C": [
+     24.455184214661536,
+     21.363872799545717
+    ],
+    "thigh": -169.28814694528944,
+    "shank": -29.143888283224392
+   },
+   "90": {
+    "H": [
+     0.0,
+     35.0
+    ],
+    "K": [
+     -72.0503034380079,
+     0.23286358511836625
+    ],
+    "W": [
+     0.0,
+     -53.7
+    ],
+    "D": [
+     -49.63465347951656,
+     -16.5462495302518
+    ],
+    "C": [
+     22.415649958491347,
+     18.220886884629834
+    ],
+    "thigh": -154.24084275071579,
+    "shank": -36.81649084483026
+   },
+   "120": {
+    "H": [
+     0.0,
+     35.0
+    ],
+    "K": [
+     -60.63249021789428,
+     -17.189090143218195
+    ],
+    "W": [
+     0.0,
+     -83.7
+    ],
+    "D": [
+     -41.769048816771615,
+     -37.88137320977253
+    ],
+    "C": [
+     18.86344140112266,
+     14.307716933445647
+    ],
+    "thigh": -139.2799528357783,
+    "shank": -47.647160225068106
+   },
+   "150": {
+    "H": [
+     0.0,
+     35.0
+    ],
+    "K": [
+     -41.10234149126663,
+     -33.63379287155345
+    ],
+    "W": [
+     0.0,
+     -113.7
+    ],
+    "D": [
+     -28.314946360650346,
+     -58.54327953373682
+    ],
+    "C": [
+     12.787395130616284,
+     10.090513337816645
+    ],
+    "thigh": -120.91589445961655,
+    "shank": -62.8261025593459
+   },
+   "165": {
+    "H": [
+     0.0,
+     35.0
+    ],
+    "K": [
+     -22.88266201460889,
+     -41.65757483200976
+    ],
+    "W": [
+     0.0,
+     -128.7
+    ],
+    "D": [
+     -15.763611610063903,
+     -68.73744043982893
+    ],
+    "C": [
+     7.119050404544987,
+     7.920134392180813
+    ],
+    "thigh": -106.62062230526335,
+    "shank": -75.27074467051672
+   }
+  }
+ },
+ "occurrences": {
+  "chassis": [
+   "side_plate_left:1",
+   "side_plate_right:1",
+   "rear_plate:1",
+   "front_fascia:1",
+   "top_cover:1",
+   "belly_tray:1",
+   "rear_module:1",
+   "bumpers:1",
+   "nose_cone:1",
+   "pogo_pedestal:1",
+   "tof_bracket:1",
+   "top_tab:1",
+   "dowel_pin_d5x5:1",
+   "pogo_female:1",
+   "pogo_male:1",
+   "aruco_marker:1",
+   "battery_5s:1",
+   "buck_12v:1",
+   "buck_5v:1",
+   "screw_m3x8_csk:1",
+   "screw_m3x8_csk:2",
+   "screw_m3x8_csk:3",
+   "screw_m3x8_csk:4",
+   "screw_m3x6_csk:1",
+   "screw_m3x6_csk:2",
+   "screw_m3x6_csk:3",
+   "screw_m3x6_csk:4",
+   "screw_m3x6_csk:5",
+   "screw_m3x6_csk:6",
+   "screw_m3x6_csk:7",
+   "screw_m3x6_csk:8",
+   "screw_m3x6_csk:9",
+   "screw_m3x6_csk:10",
+   "screw_m3x8_button:1",
+   "screw_m3x8_button:2",
+   "screw_m3x8_button:3",
+   "screw_m3x8_button:4",
+   "screw_m3x8_button:5",
+   "screw_m3x8_button:6",
+   "screw_m3x8_button:7",
+   "screw_m3x8_button:8",
+   "screw_m3x8_button:9",
+   "screw_m3x8_button:10",
+   "screw_m3x12_pan:1",
+   "screw_m3x12_pan:2",
+   "screw_m3x8_csk:5",
+   "screw_m3x8_csk:6",
+   "screw_m3x8_csk:7",
+   "screw_m3x8_csk:8",
+   "standoff_m3_d6x12:1",
+   "standoff_m3_d6x12:2",
+   "screw_m3x8_csk:9",
+   "screw_m3x8_csk:10",
+   "standoff_m3_d6x12:3",
+   "standoff_m3_d6x12:4",
+   "screw_m3x8_csk:11",
+   "screw_m3x8_csk:12",
+   "pi5_with_cooler:1",
+   "standoff_m2p5_d5x20:1",
+   "screw_m2p5x6_csk:1",
+   "screw_m2p5x5_pan:1",
+   "standoff_m2p5_d5x20:2",
+   "screw_m2p5x6_csk:2",
+   "screw_m2p5x5_pan:2",
+   "standoff_m2p5_d5x20:3",
+   "screw_m2p5x6_csk:3",
+   "screw_m2p5x5_pan:3",
+   "standoff_m2p5_d5x20:4",
+   "screw_m2p5x6_csk:4",
+   "screw_m2p5x5_pan:4",
+   "imu:1",
+   "screw_m2p5x6_pan:1",
+   "screw_m2p5x6_pan:2",
+   "tof_camera:1",
+   "screw_m2p5x5_pan:5",
+   "screw_m2p5x5_pan:6",
+   "screw_m2p5x5_pan:7",
+   "screw_m3x6_button:1",
+   "screw_m3x6_button:2",
+   "colour_camera:1",
+   "spacer_m2_d4x3:1",
+   "screw_m2x8_csk:1",
+   "nut_m2:1",
+   "spacer_m2_d4x3:2",
+   "screw_m2x8_csk:2",
+   "nut_m2:2",
+   "spacer_m2_d4x3:3",
+   "screw_m2x8_csk:3",
+   "nut_m2:3",
+   "spacer_m2_d4x3:4",
+   "screw_m2x8_csk:4",
+   "nut_m2:4",
+   "latch_servo_plate:1",
+   "latch_servo_hd1910:1",
+   "screw_st2x6_csk:1",
+   "screw_st2x6_csk:2",
+   "screw_st2x6_csk:3",
+   "screw_st2x6_csk:4",
+   "latch_servo_horn:1",
+   "latch_servo_horn:2",
+   "yoke_bottom:1",
+   "latch_column:1",
+   "yoke_top:1",
+   "standoff_m3_d6x38p2:1",
+   "screw_m3x6_csk:11",
+   "screw_m3x6_button:3",
+   "screw_m2x14_csk:1",
+   "screw_m2x4_csk:1",
+   "screw_m2x14_csk:2",
+   "screw_m2x4_csk:2",
+   "screw_m2x14_csk:3",
+   "screw_m2x4_csk:3",
+   "screw_m2x14_csk:4",
+   "screw_m2x4_csk:4"
+  ],
+  "leg_left": [
+   "knee_servo_L:1",
+   "hip_servo_L:1",
+   "screw_st2x8_csk_L:1",
+   "screw_st2x8_csk_L:2",
+   "screw_st2x8_csk_L:3",
+   "screw_st2x8_csk_L:4",
+   "screw_st2x8_csk_L:5",
+   "screw_st2x8_csk_L:6",
+   "screw_st2x8_csk_L:7",
+   "screw_st2x8_csk_L:8",
+   "hip_horn_L:1",
+   "hip_arm_L:1",
+   "screw_m3x6_csk_L:1",
+   "screw_m3x6_csk_L:2",
+   "screw_m3x6_csk_L:3",
+   "screw_m3x6_csk_L:4",
+   "knee_horn_L:1",
+   "horn_adapter_L:1",
+   "screw_m3x6_csk_L:5",
+   "screw_m3x20_csk_L:1",
+   "screw_m3x6_csk_L:6",
+   "screw_m3x20_csk_L:2",
+   "screw_m3x6_csk_L:7",
+   "screw_m3x20_csk_L:3",
+   "screw_m3x6_csk_L:8",
+   "screw_m3x20_csk_L:4",
+   "knee_hub_L:1",
+   "hub_cap_L:1",
+   "crank_L:1",
+   "thigh_L:1",
+   "bearing_6704_2rs_L:1",
+   "hip_link_L:1",
+   "shank_L:1",
+   "push_rod_L:1",
+   "wheel_spacer_L:1",
+   "wheel_stator_L:1",
+   "wheel_L:1",
+   "screw_st2p9x13_pan_L:1",
+   "screw_st2p9x13_pan_L:2",
+   "screw_st2p9x13_pan_L:3",
+   "washer_m3_shim_1p0_L:1",
+   "shoulder_screw_d4x4_m3_L:1",
+   "bushing_gfm_0405_03_L:1",
+   "washer_m3_shim_1p0_L:2",
+   "shoulder_screw_d4x4_m3_L:2",
+   "bushing_gfm_0405_03_L:2",
+   "washer_m3_shim_1p0_L:3",
+   "shoulder_screw_d4x4_m3_L:3",
+   "bushing_gfm_0405_03_L:3",
+   "washer_m3_shim_1p0_L:4",
+   "shoulder_screw_d4x4_m3_L:4",
+   "washer_m3_shim_0p5_L:1",
+   "shoulder_screw_d4x4_m3_L:5",
+   "bushing_gfm_0405_03_L:4",
+   "shoulder_screw_d4x8_m3_L:1",
+   "spacer_m4_d6x4_L:1",
+   "bushing_gfm_0405_03_L:5"
+  ],
+  "leg_right": [
+   "knee_servo_R:1",
+   "hip_servo_R:1",
+   "screw_st2x8_csk_R:1",
+   "screw_st2x8_csk_R:2",
+   "screw_st2x8_csk_R:3",
+   "screw_st2x8_csk_R:4",
+   "screw_st2x8_csk_R:5",
+   "screw_st2x8_csk_R:6",
+   "screw_st2x8_csk_R:7",
+   "screw_st2x8_csk_R:8",
+   "hip_horn_R:1",
+   "hip_arm_R:1",
+   "screw_m3x6_csk_R:1",
+   "screw_m3x6_csk_R:2",
+   "screw_m3x6_csk_R:3",
+   "screw_m3x6_csk_R:4",
+   "knee_horn_R:1",
+   "horn_adapter_R:1",
+   "screw_m3x6_csk_R:5",
+   "screw_m3x20_csk_R:1",
+   "screw_m3x6_csk_R:6",
+   "screw_m3x20_csk_R:2",
+   "screw_m3x6_csk_R:7",
+   "screw_m3x20_csk_R:3",
+   "screw_m3x6_csk_R:8",
+   "screw_m3x20_csk_R:4",
+   "knee_hub_R:1",
+   "hub_cap_R:1",
+   "crank_R:1",
+   "thigh_R:1",
+   "bearing_6704_2rs_R:1",
+   "hip_link_R:1",
+   "shank_R:1",
+   "push_rod_R:1",
+   "wheel_spacer_R:1",
+   "wheel_stator_R:1",
+   "wheel_R:1",
+   "screw_st2p9x13_pan_R:1",
+   "screw_st2p9x13_pan_R:2",
+   "screw_st2p9x13_pan_R:3",
+   "washer_m3_shim_1p0_R:1",
+   "shoulder_screw_d4x4_m3_R:1",
+   "bushing_gfm_0405_03_R:1",
+   "washer_m3_shim_1p0_R:2",
+   "shoulder_screw_d4x4_m3_R:2",
+   "bushing_gfm_0405_03_R:2",
+   "washer_m3_shim_1p0_R:3",
+   "shoulder_screw_d4x4_m3_R:3",
+   "bushing_gfm_0405_03_R:3",
+   "washer_m3_shim_1p0_R:4",
+   "shoulder_screw_d4x4_m3_R:4",
+   "washer_m3_shim_0p5_R:1",
+   "shoulder_screw_d4x4_m3_R:5",
+   "bushing_gfm_0405_03_R:4",
+   "shoulder_screw_d4x8_m3_R:1",
+   "spacer_m4_d6x4_R:1",
+   "bushing_gfm_0405_03_R:5"
+  ]
+ },
+ "dxf": {
+  "side_plate_left": [
+   -50,
+   62,
+   3
+  ],
+  "side_plate_right": [
+   -50,
+   62,
+   3
+  ],
+  "rear_plate": [
+   0,
+   60,
+   2
+  ],
+  "front_fascia": [
+   30,
+   30,
+   2
+  ],
+  "top_tab": [
+   -10,
+   6.5,
+   3
+  ],
+  "yoke_bottom": [
+   0,
+   9.5,
+   3
+  ],
+  "yoke_top": [
+   0,
+   9.5,
+   2
+  ],
+  "latch_servo_plate": [
+   -58.5,
+   0,
+   2
+  ],
+  "thigh": [
+   40,
+   5,
+   3
+  ],
+  "shank": [
+   45,
+   3,
+   3
+  ],
+  "crank": [
+   14,
+   3,
+   3
+  ],
+  "push_rod": [
+   40,
+   0,
+   3
+  ],
+  "hip_link": [
+   13,
+   0,
+   3
+  ],
+  "hip_arm": [
+   12,
+   3,
+   3
+  ],
+  "horn_adapter": [
+   7.95,
+   3.29,
+   3
+  ]
+ }
+}
